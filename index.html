@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Redirecting...</title>
+    <script>
+        window.onload = function() {
+            var userAgent = navigator.userAgent || navigator.vendor || window.opera;
+            
+            // PASTE YOUR TWO BITLY LINKS HERE
+            var iosBitly = "https://apple.co/4dUheuO"; 
+            var androidBitly = "https://bit.ly/dramastory-app";
+            var fallbackUrl = "https://dramastory.tv/"; 
+
+            if (/iPad|iPhone|iPod/.test(userAgent) && !window.MSStream) {
+                window.location.replace(iosBitly);
+            } else if (/android/i.test(userAgent)) {
+                window.location.replace(androidBitly);
+            } else {
+                window.location.replace(fallbackUrl);
+            }
+        };
+    </script>
+</head>
+<body>
+    <p>Loading...</p>
+</body>
+</html>
